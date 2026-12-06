@@ -2,6 +2,10 @@
   <img src="assets/banner.png" alt="JHARD Systems — Sistemas e software à medida" width="100%">
 </p>
 
+<p align="center">
+  <b>Português</b> · <a href="https://github.com/jhardsystems/jhardsystems/blob/main/README.en.md">English</a>
+</p>
+
 ## Olá, sou o João Henrique 👋
 
 Sou programador em Portugal e fundador da **[JHARD Systems](https://jhardsystems.github.io/)**. Crio sites e sistemas à medida para pequenas empresas de serviços, como barbearias, empresas de pintura, clínicas e lojas. São negócios que ainda gerem marcações, pedidos e orçamentos à mão, e eu ajudo a passar isso para o digital.
@@ -12,7 +16,7 @@ Sou programador em Portugal e fundador da **[JHARD Systems](https://jhardsystems
 |---|---|---|
 | [**Portfólio JHARD Systems**](https://jhardsystems.github.io/) | O meu site e portfólio | React 19 · Vite · TypeScript · Three.js |
 | [**Oliver Painting**](https://jhardsystems.github.io/oliver-painting/) | Site e pedidos de orçamento para uma empresa de pintura | React 19 · Vite · Tailwind 4 |
-| [**DoubleA Barbearia**](https://github.com/jhardsystems/doublea-barbearia) | Site e marcações online para uma barbearia | PHP 8.2 · MySQL |
+| [**DoubleA Barbearia**](https://jhardsystems.github.io/doublea-barbearia/) | Site e marcações online para uma barbearia | PHP 8.2 · MySQL |
 
 ### O que faço
 
