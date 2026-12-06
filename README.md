@@ -2,18 +2,25 @@
   <img src="assets/banner.png" alt="JHARD Systems — Sistemas e software à medida" width="100%">
 </p>
 
-## Olá, somos a JHARD Systems
+## Olá, sou o João Henrique 👋
 
-Desenvolvemos sistemas e software à medida para pequenas e médias empresas de serviços — barbearias, empresas de pintura, clínicas e lojas — que hoje gerem pedidos, marcações e orçamentos à mão.
+Sou programador em Portugal e fundador da **[JHARD Systems](https://jhardsystems.github.io/)**. Crio sites e sistemas à medida para pequenas empresas de serviços, como barbearias, empresas de pintura, clínicas e lojas. São negócios que ainda gerem marcações, pedidos e orçamentos à mão, e eu ajudo a passar isso para o digital.
 
-### O que fazemos
+### Projetos em destaque
+
+| Projeto | O que é | Stack |
+|---|---|---|
+| [**Portfólio JHARD Systems**](https://jhardsystems.github.io/) | O meu site e portfólio | React 19 · Vite · TypeScript · Three.js |
+| [**Oliver Painting**](https://jhardsystems.github.io/oliver-painting/) | Site e pedidos de orçamento para uma empresa de pintura | React 19 · Vite · Tailwind 4 |
+| [**DoubleA Barbearia**](https://github.com/jhardsystems/doublea-barbearia) | Site e marcações online para uma barbearia | PHP 8.2 · MySQL |
+
+### O que faço
 
 - **Sites e portfólios** rápidos, pensados primeiro para o telemóvel
 - **Marcações online** e formulários de pedido e orçamento
 - **Painéis de gestão** para acompanhar clientes, pedidos e serviços
 - **Integrações** com WhatsApp, email, pagamentos e folhas de cálculo
 - **Lojas Shopify** e temas à medida
-- **Alojamento e manutenção**
 
 ### Tecnologias
 
@@ -25,6 +32,7 @@ Desenvolvemos sistemas e software à medida para pequenas e médias empresas de 
 ![MySQL](https://img.shields.io/badge/MySQL-0e1116?style=flat-square&logo=mysql&logoColor=2f5bff)
 ![Shopify](https://img.shields.io/badge/Shopify-0e1116?style=flat-square&logo=shopify&logoColor=2f5bff)
 
-### Contacto
+### Fala comigo
 
+[![Portfólio](https://img.shields.io/badge/Portfólio-jhardsystems.github.io-2f5bff?style=flat-square&logo=githubpages&logoColor=white)](https://jhardsystems.github.io/)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-+351_928_411_213-2f5bff?style=flat-square&logo=whatsapp&logoColor=white)](https://wa.me/351928411213)
