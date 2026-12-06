@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/banner.png" alt="JHARD Systems — Sistemas e software à medida" width="100%">
+  <img src="assets/banner.png" alt="JHARD Systems — Sistemas e software à medida" width="70%">
 </p>
 
 ## Olá, sou o João Henrique 👋
