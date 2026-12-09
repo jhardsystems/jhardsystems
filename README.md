@@ -8,7 +8,7 @@
 
 ## Olá, sou o João Henrique 👋
 
-Sou programador em Portugal e fundador da **[JHARD Systems](https://jhardsystems.github.io/)**. Crio sites e sistemas à medida para pequenas empresas de serviços, como barbearias, empresas de pintura, clínicas e lojas. São negócios que ainda gerem marcações, pedidos e orçamentos à mão, e eu ajudo a passar isso para o digital.
+Sou programador em Portugal e fundador da **[JHARD Systems](https://jhardsystems.github.io/)**. Crio sites, lojas, agentes de IA e sistemas à medida para pequenas empresas de serviços, como barbearias, empresas de pintura, restaurantes, clínicas e lojas. São negócios que ainda gerem marcações, pedidos e orçamentos à mão, e eu ajudo a passar isso para o digital.
 
 ### Projetos em destaque
 
@@ -25,6 +25,9 @@ Sou programador em Portugal e fundador da **[JHARD Systems](https://jhardsystems
 - **Painéis de gestão** para acompanhar clientes, pedidos e serviços
 - **Integrações** com WhatsApp, email, pagamentos e folhas de cálculo
 - **Lojas Shopify** e temas à medida
+- **Agentes de IA no WhatsApp** que respondem a perguntas, recolhem pedidos e marcam horas
+- **Chatbots no site** com a informação da empresa
+- **Automações**: lembretes, avisos e ligações entre formulários, WhatsApp, email e folhas de cálculo
 
 ### Tecnologias
 
@@ -35,6 +38,8 @@ Sou programador em Portugal e fundador da **[JHARD Systems](https://jhardsystems
 ![PHP](https://img.shields.io/badge/PHP-0e1116?style=flat-square&logo=php&logoColor=2f5bff)
 ![MySQL](https://img.shields.io/badge/MySQL-0e1116?style=flat-square&logo=mysql&logoColor=2f5bff)
 ![Shopify](https://img.shields.io/badge/Shopify-0e1116?style=flat-square&logo=shopify&logoColor=2f5bff)
+![Three.js](https://img.shields.io/badge/Three.js-0e1116?style=flat-square&logo=threedotjs&logoColor=2f5bff)
+![GSAP](https://img.shields.io/badge/GSAP-0e1116?style=flat-square&logo=greensock&logoColor=2f5bff)
 
 ### Fala comigo
 

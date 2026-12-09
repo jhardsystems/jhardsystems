@@ -8,7 +8,7 @@
 
 ## Hi, I'm João Henrique 👋
 
-I'm a developer based in Portugal and the founder of **[JHARD Systems](https://jhardsystems.github.io/)**. I build custom websites and systems for small service businesses, such as barbershops, painting companies, clinics and shops. Many of them still handle bookings, requests and quotes by hand, and I help them move that online.
+I'm a developer based in Portugal and the founder of **[JHARD Systems](https://jhardsystems.github.io/)**. I build custom websites, online stores, AI agents and systems for small service businesses, such as barbershops, painting companies, restaurants, clinics and shops. Many of them still handle bookings, requests and quotes by hand, and I help them move that online.
 
 ### Featured projects
 
@@ -25,6 +25,9 @@ I'm a developer based in Portugal and the founder of **[JHARD Systems](https://j
 - **Admin dashboards** to track customers, requests and services
 - **Integrations** with WhatsApp, email, payments and spreadsheets
 - **Shopify stores** and custom themes
+- **AI agents on WhatsApp** that answer questions, take requests and book appointments
+- **Website chatbots** that know the business
+- **Automations**: reminders, notifications and links between forms, WhatsApp, email and spreadsheets
 
 ### Tech stack
 
@@ -35,6 +38,8 @@ I'm a developer based in Portugal and the founder of **[JHARD Systems](https://j
 ![PHP](https://img.shields.io/badge/PHP-0e1116?style=flat-square&logo=php&logoColor=2f5bff)
 ![MySQL](https://img.shields.io/badge/MySQL-0e1116?style=flat-square&logo=mysql&logoColor=2f5bff)
 ![Shopify](https://img.shields.io/badge/Shopify-0e1116?style=flat-square&logo=shopify&logoColor=2f5bff)
+![Three.js](https://img.shields.io/badge/Three.js-0e1116?style=flat-square&logo=threedotjs&logoColor=2f5bff)
+![GSAP](https://img.shields.io/badge/GSAP-0e1116?style=flat-square&logo=greensock&logoColor=2f5bff)
 
 ### Get in touch
 
